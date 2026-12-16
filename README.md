@@ -18,6 +18,7 @@ Explore where you've been, filter your activities, and visualize your routes wit
 - Google Maps JavaScript API
 - Strava API
 - JavaScript
+- OAuth
 - CSS
 
 ## Getting Started
